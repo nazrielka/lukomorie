@@ -101,6 +101,10 @@ a {
     text-decoration: none;
     color: var(--dark-green)
 }
+.date {
+    font-size: 0.875rem;
+    color: var(--gray);
+}
 
 .main-btn, .btn {
     display: inline-flex;
@@ -138,6 +142,35 @@ a {
     cursor: not-allowed;
     pointer-events: none;
 }
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.pagination button {
+    border: none;
+    background: none;
+    font-size: 1rem;
+    color: var(--dark-green);
+    cursor: pointer;
+}
+.pagination .pagination-arrow img {
+    width: 40px;
+    height: 40px;
+}
+.pagination .pagination-number {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+}
+.pagination .pagination-number:hover {
+    color: var(--white);
+    background: var(--linear-green-mint);
+}
+
 header {
     width: 100%;
     max-width: 1920px;
@@ -200,6 +233,9 @@ nav .main-btn {
     p, a {
         font-size: 0.875rem;
     }
+    .date {
+        font-size: 0.75rem;
+    }
 
     header {
         padding-inline: 60px;
@@ -259,5 +295,17 @@ nav .main-btn {
     }
     header nav > a:not(.logotype) {
         display: none;
+    }
+
+    .pagination {
+        gap: 0.5rem;
+    }
+    .pagination .pagination-arrow img {
+        width: 32px;
+        height: 32px;
+    }
+    .pagination .pagination-number {
+        width: 30px;
+        height: 30px;
     }
 }
