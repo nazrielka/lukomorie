@@ -1,0 +1,268 @@
+:root {
+    --dark-green: #0F2F0F;
+    --dark-gray: #666666;
+    --gray: #999999;
+    --light-gray: #EBEBEB;
+    --white: #FAFAFA;
+    --accent-pink: #FFA5A5;
+    --accent-blue: #AAFFEE;
+    --accent-yellow: #FFE550;
+    --green: #85DE85;
+    --linear-green-mint: linear-gradient(to right, var(--green), #44CF99);
+
+    --shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    --radius: 50px;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito-ExtraLight.ttf');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito-Bold.ttf');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito-Black.ttf');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--dark-green);
+    background-color: var(--light-gray);
+}
+.container {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 900;
+}
+h2 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+h3 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+p {
+    font-size: 1rem;
+    font-weight: 400;
+}
+.card-price {
+    font-size: 1rem;
+    font-weight: 700;
+}
+h1, h2, h3, .card-price, .copyright, header nav menu a:hover, .btn, .main-btn:hover {
+    background: var(--linear-green-mint);
+    background-clip: text;
+    color: transparent;
+}
+a {
+    font-size: 1rem;
+    font-weight: 200;
+    text-decoration: none;
+    color: var(--dark-green)
+}
+
+.main-btn, .btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    font-size: 1.5rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+.main-btn {
+    color: var(--white);
+    background: var(--linear-green-mint);
+    border: 2px solid transparent;
+}
+.btn {
+    border: 2px solid var(--green)
+}
+.main-btn:hover {
+    border: 2px solid var(--green);
+}
+.btn:hover {
+    color: var(--white);
+    background: var(--linear-green-mint);
+    border-color: transparent;
+}
+.main-btn:active, .btn:active {
+    transform: translateY(2px);
+}
+.main-btn:focus-visible, .btn:focus-visible {
+    outline: 0.125rem solid var(--dark-green);
+    outline-offset: 0.25rem;
+}
+.main-btn:disabled, .btn:disabled {
+    color: var(--gray);
+    background: var(--light-gray);
+    border-color: var(--light-gray);
+    cursor: not-allowed;
+    pointer-events: none;
+}
+header {
+    width: 100%;
+    max-width: 1920px;
+    position: fixed;
+    padding: 40px 60px 0;
+    z-index: 100;
+}
+header nav {
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    background-color: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.logotype img {
+    width: 200px;
+}
+.burger-menu {
+    display: none;
+}
+header nav label {
+    display: none;
+    cursor: pointer;
+}
+header nav img {
+    width: 50px;
+    height: 50px;
+}
+header nav menu {
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    left: 40%;
+    list-style: none;
+}
+header nav menu a {
+    display: block;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+nav .main-btn {
+    padding: 5px 20px;
+}
+
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 2rem;
+    }
+    h2, h3 {
+        font-size: 1.5rem;
+    }
+    h4, .main-btn, .btn {
+        font-size: 1rem;
+    }
+    p, a {
+        font-size: 0.875rem;
+    }
+    
+    header {
+        padding-inline: 60px;
+    }
+    .logotype img {
+        width: 150px;
+    }
+     header nav label {
+        display: flex;
+    }
+    header nav img {
+        width: 40px;
+        height: 40px;
+    }
+    header nav menu {
+        top: 110%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0px;
+        padding: 20px;
+        background: var(--white);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        opacity: 0;
+        visibility: hidden;
+    }
+    header nav menu li {
+        width: 100%;
+        text-align: center;
+    }
+    .burger-menu:checked ~ menu {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+@media (max-width: 600px) {
+    h1, h2 {
+        font-size: 1.5rem;
+    }
+    h3, h4 {
+        font-size: 1rem;
+    }
+    .main-btn, .btn {
+        font-size: 0.875rem;
+    }
+    p, a {
+        font-size: 0.675rem;
+    }
+    header {
+        padding-inline: 20px;
+    }
+    header nav img {
+        width: 35px;
+        height: 35px;
+    }
+    header nav > a:not(.logotype) {
+        display: none;
+    }
+}
