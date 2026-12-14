@@ -158,7 +158,7 @@ nav .main-btn, nav menu li:last-child {
     font-size: 0.875rem;
 }
 .pagination {
-    /* display: none; */
+    display: none;
 }
 
 @media (max-width: 1024px) {
