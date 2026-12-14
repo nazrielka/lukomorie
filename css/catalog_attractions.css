@@ -33,11 +33,18 @@ main {
 
 .sorted .main-btn:hover:not(.sorted .filter-button) {
     border: 2px solid var(--accent-pink);
+    background: var(--white);
     color: var(--accent-pink);
 }
 
 .sorted .filter-button {
     background: var(--linear-green-mint);
+}
+
+.sorted .filter-button:hover {
+    color: var(--green);
+    background: var(--white);
+    border: 2px solid var(--green);
 }
 
 .search-input{
