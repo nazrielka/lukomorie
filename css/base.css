@@ -8,6 +8,7 @@
     --accent-blue: #AAFFEE;
     --accent-yellow: #FFE550;
     --green: #85DE85;
+    --dark-cyan: #0D4749;
     --linear-green-mint: linear-gradient(to right, var(--green), #44CF99);
 
     --shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
@@ -86,7 +87,7 @@ p {
     font-weight: 400;
 }
 .card-price {
-    font-size: 1rem;
+    font-size: 1.5rem;
     font-weight: 700;
 }
 h1, h2, h3, .card-price, .copyright, header nav menu a:hover, .btn, .main-btn:hover {
