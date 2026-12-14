@@ -191,23 +191,19 @@ header nav {
 .logotype img {
     width: 200px;
 }
-.burger-menu {
-    display: none;
-}
-header nav label {
-    display: none;
-    cursor: pointer;
-}
 header nav img {
     width: 50px;
     height: 50px;
+}
+.burger-menu {
+    display: none;
+    cursor: pointer;
 }
 header nav menu {
     gap: 20px;
     display: flex;
     align-items: center;
     justify-content: space-around;
-    position: absolute;
     left: 40%;
     list-style: none;
 }
@@ -243,7 +239,7 @@ nav .main-btn {
     .logotype img {
         width: 150px;
     }
-     header nav label {
+    .burger-menu {
         display: flex;
     }
     header nav img {
@@ -251,7 +247,8 @@ nav .main-btn {
         height: 40px;
     }
     header nav menu {
-        top: 110%;
+        position: absolute;
+        top: 85%;
         left: 0;
         right: 0;
         flex-direction: column;
@@ -262,12 +259,13 @@ nav .main-btn {
         box-shadow: var(--shadow);
         opacity: 0;
         visibility: hidden;
+        z-index: 101;
     }
     header nav menu li {
         width: 100%;
         text-align: center;
     }
-    .burger-menu:checked ~ menu {
+    .menu-wrapper:hover menu {
         opacity: 1;
         visibility: visible;
     }
