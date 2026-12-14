@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="css/catalog_attractions.css">
 </head>
-<body class="container">
+<body>
 <header>
     <nav>
         <a href="#" class="logotype"><img src="img/logotype.svg" alt="Лукоморье"></a>
@@ -31,24 +31,187 @@
     <h1>Аттракционы</h1>
     <aside class="sorted">
         <div class="filters">
-            <p>Фильтрация</p>
-            <button class="filter-button">Батуты</button>
-            <button class="filter-button">3-12 лет</button>
-            <button class="filter-button">Выездной</button>
-            <button class="filter-button">Лето</button>
-            <button class="button">Изменить</button>
+            <p class="big-text">Фильтрация:</p>
+            <button class="main-btn">Батуты</button>
+            <button class="main-btn">3-12 лет</button>
+            <button class="main-btn">Выездной</button>
+            <button class="main-btn">Лето</button>
+            <button class="main-btn filter-button">Изменить</button>
         </div>
         <div class="price-sort">
-            <p>Сортировка:</p>
-            <button class="filter-button">Бюджетные</button>
-            <button class="button">Изменить</button>
+            <p class="big-text">Сортировка:</p>
+            <button class="main-btn">Бюджетные</button>
+            <button class="filter-button main-btn">Изменить</button>
         </div>
         <div class="search-input">
-            <input type="search" class="search" placeholder="Поиск...">
+            <input id="search-row" class="search" placeholder="Поиск...">
+            <label for="search-row">
+                <img src="img/icons/search-icon-default.svg" alt="Поиск">
+            </label>
         </div>
     </aside>
-    <section>
-        <article></article>
+    <section class="cards">
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+        <article class="card">
+            <img src="img/images/attraction_3.png" alt="Надувной батут 1">
+            <div class="card-info">
+                <div class="tegs">
+                    <p class="teg-accent-pink">Площадка</p>
+                    <p class="teg-accent-yellow">Лето</p>
+                    <p class="teg-accent-blue">Популярное</p>
+                </div>
+                <p class="big-text">Надувной батут</p>
+                <p class="card-price">399 ₽ / 20 минут</p>
+                <hr>
+                <div class="card-text">
+                    <p>- до 12 человек</p>
+                    <p>- от 6 до 12 лет</p>
+                    <p class="none-p">- выездной</p>
+                    <p>- 20 минут</p>
+                </div>
+                <button class="main-btn">Купить билет</button>
+            </div>
+        </article>
+
     </section>
 </main>
 </body>

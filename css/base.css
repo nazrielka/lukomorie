@@ -147,7 +147,7 @@ header {
     width: 100%;
     max-width: 1920px;
     position: fixed;
-    padding: 40px 60px 0;
+    padding: 2.5rem 3.75rem 0;
     z-index: 100;
 }
 header nav {
