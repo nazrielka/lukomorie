@@ -1,0 +1,27 @@
+nav > a:nth-last-child(2), nav menu li:nth-last-child(2) {
+    display: none;
+}
+.auth {
+    min-height: 100vh;
+    padding: 160px 0 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.auth form {
+    width: 100%;
+    max-width: 650px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.auth h1 {
+    text-align: center;
+}
+.auth form p {
+    text-align: center;
+}

@@ -40,7 +40,6 @@ nav .main-btn, nav menu li:last-child {
     object-fit: cover;
     border-radius: var(--radius);
 }
-
 .about-us h2 {
     padding: 40px 100px;
 }
@@ -314,6 +313,9 @@ nav .main-btn, nav menu li:last-child {
 }
 
 @media (max-width: 600px) {
+    header nav menu li:nth-last-child(2) {
+        display: inline;
+    }
     .hero {
         padding: 160px 20px 60px;
         flex-direction: column-reverse;

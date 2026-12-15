@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logotype">
+                <img src="img/logotype.svg" alt="Лукоморье">
+            </a>
+            <div class="menu-wrapper">
+                <div class="burger-menu">
+                    <img src="img/icons/menu-icon.svg" alt="Меню">
+                </div>
+                <menu>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog_attractions.html">Аттракционы</a></li>
+                    <li><a href="catalog_celebrations.html">Праздники</a></li>
+                    <li><a href="profil.html">Профиль</a></li>
+                    <li><a href="#">Вход</a></li>
+                </menu>
+            </div>
+            <a href="profil.html"><img src="img/icons/profil-icon.svg" alt="Профиль"></a>
+            <a href="#" class="main-btn">Вход</a>
+        </nav>
+    </header>
+    <main>
+        <section class="auth">
+            <form>
+                <h1>Регистрация</h1>
+                <div class="field">
+                    <label for="fio">ФИО</label>
+                    <input type="text" id="fio" name="fio" maxlength="150" placeholder="Введите ФИО" required>
+                </div>
+                <div class="field">
+                    <label for="contact">Номер телефона или почта</label>
+                    <input type="text" id="contact" name="contact" placeholder="Введите номер телефона или почту" required>
+                </div>
+                <div class="field">
+                    <label for="password">Пароль</label>
+                    <div class="password-field">
+                        <input type="password" id="password" name="password" placeholder="Введите пароль" required>
+                        <button type="button">
+                            <img src="img/icons/seek-icon.svg" alt="Иконка отображения/скрытия пароля">
+                        </button>
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="password-repeat">Повтор пароля</label>
+                    <div class="password-field">
+                        <input type="password" id="password-repeat" name="password-repeat" placeholder="Повторите пароль" required>
+                        <button type="button">
+                            <img src="img/icons/seek-icon.svg" alt="Иконка отображения/скрытия пароля">
+                        </button>
+                    </div>
+                </div>
+                <div class="agreement">
+                    <input type="checkbox" id="personality" name="personality" required>
+                    <label for="personality">Даю согласие на обработку персональных данных. <a href="#">Политика обработки персональных данных</a></label>
+                </div>
+                <button type="submit" class="main-btn">Зарегистрироваться</button>
+                <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
