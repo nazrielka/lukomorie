@@ -1,0 +1,46 @@
+main {
+    min-height: 100vh;
+    padding: 120px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px
+}
+main p {
+    font-size: 1.5rem;
+    max-width: 400px;
+    color: var(--dark-gray);
+}
+main .main-btn {
+    padding: 6px 12px;
+}
+
+@media (max-width: 1024px) {
+    main h1 {
+        font-size: 2.25rem;
+    }
+    main p {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 100px 20px 30px;
+    }
+    main h1 {
+        margin-bottom: 1.5rem;
+        font-size: 1.5rem;
+    }
+    main p {
+        max-width: 10rem;
+        margin-bottom: 1rem;
+        font-size: 0.75rem;
+    }
+    main .main-btn {
+        padding: 6px 12px;
+        font-size: 0.75rem;
+    }
+}
