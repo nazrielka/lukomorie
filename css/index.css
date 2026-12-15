@@ -6,7 +6,7 @@ nav .main-btn, nav menu li:last-child {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: var(--white);
+    background-color: var(--white)
 }
 .hero-content {
     width: 55%;
@@ -23,7 +23,7 @@ nav .main-btn, nav menu li:last-child {
 .hero-content p {
     width: 55%;
     margin-bottom: 3rem;
-    font-size: 1.5rem;
+    font-size: 1.5rem
 }
 .hero-actions {
     width: 100%;
@@ -49,7 +49,7 @@ nav .main-btn, nav menu li:last-child {
     display: flex;
     justify-content: space-between;
     gap: 2%;
-    background: var(--linear-green-mint);
+    background: var(--linear-green-mint)
 }
 .about-us-card {
     width: 23%;
@@ -61,7 +61,7 @@ nav .main-btn, nav menu li:last-child {
     gap: 1rem;
     background-color: var(--white);
     border-radius: var(--radius);
-    box-shadow: var(--shadow);
+    box-shadow: var(--shadow)
 }
 .about-us-card img {
     height: 110px;
@@ -109,7 +109,7 @@ nav .main-btn, nav menu li:last-child {
     align-items: center;
     justify-content: space-between;
     background-color: var(--white);
-    border-radius: var(--radius);
+    border-radius: var(--radius)
 }
 .review-image {
     width: 45%;
@@ -146,7 +146,7 @@ nav .main-btn, nav menu li:last-child {
     padding: 0.5rem;
     color: var(--white);
     background: var(--linear-green-mint);
-    border-radius: 50%;
+    border-radius: 50%
 }
 .review-text {
     display: flex;
@@ -157,8 +157,59 @@ nav .main-btn, nav menu li:last-child {
     color: var(--gray);
     font-size: 0.875rem;
 }
-.pagination {
+.reviews .pagination {
     display: none;
+}
+
+.gallery {
+    padding: 80px 0 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    background-color: var(--white);
+}
+.gallery > p {
+    color: var(--gray);
+    font-size: 1.5rem;
+}
+.slider-gallery {
+    width: 100%;
+    aspect-ratio: 3;
+    position: relative;
+}
+.gallery-photo {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.gallery-photo img {
+    object-fit: cover;
+    border-radius: var(--radius)
+}
+.gallery-photo:nth-child(3) {
+    left: 28%;
+    width: 44%;
+    z-index: 2;
+}
+.gallery-photo:nth-child(3) img {
+    aspect-ratio: 1.5;
+}
+.gallery-photo:nth-child(2) {
+    left: 8%;
+    width: 18%;
+}
+.gallery-photo:nth-child(4) {
+    right: 8%;
+    width: 18%;
+}
+.gallery-photo:nth-child(1) {
+    left: -8%;
+    width: 14%;
+}
+.gallery-photo:nth-child(5) {
+    right: -8%;
+    width: 14%;
 }
 
 @media (max-width: 1024px) {
@@ -236,9 +287,30 @@ nav .main-btn, nav menu li:last-child {
     .review-text .review-author {
         font-size: 0.75rem;
     }
-    .pagination {
-        display: flex
+
+    .gallery {
+        padding-bottom: 80px;
     }
+    .gallery p {
+        font-size: 1rem;
+    }
+    .slider-gallery {
+        aspect-ratio: 2.25;
+    }
+    .gallery-photo:nth-child(3) {
+        left: 20%;
+        width: 60%;
+    }
+    .gallery-photo:nth-child(2) {
+        left: -5%;
+        width: 21%
+    }
+    .gallery-photo:nth-child(4) {
+        right: -5%;
+        width: 21%;
+    }
+
+    
 }
 
 @media (max-width: 600px) {
@@ -317,4 +389,34 @@ nav .main-btn, nav menu li:last-child {
     .review-text > p {
         font-size: 0.875rem;
     }
+    .reviews  .pagination {
+        display: flex
+    }
+
+    .gallery p {
+        font-size: 0.75rem;
+    }
+    .slider-gallery {
+        aspect-ratio: 1.5;
+    }
+    .gallery-photo:nth-child(3) {
+        left: 10%;
+        width: 80%;
+    }
+    .gallery-photo:nth-child(2) {
+        left: -26%;
+        width: 32%
+    }
+    .gallery-photo:nth-child(4) {
+        right: -26%;
+        width: 32%;
+    }
+    .gallery-photo:nth-child(1) {
+        left: -32%;
+    }
+    .gallery-photo:nth-child(5) {
+        right: -32%;
+    }
+
+
 }

@@ -130,7 +130,7 @@ a {
 .btn:hover {
     color: var(--white);
     background: var(--linear-green-mint);
-    border-color: transparent;
+    border-color: transparent
 }
 .main-btn:active, .btn:active {
     transform: translateY(2px);
@@ -166,7 +166,7 @@ a {
     align-items: center;
     justify-content: center;
 }
-.pagination .pagination-number:hover {
+.pagination .current-number {
     color: var(--white);
     background: var(--linear-green-mint);
 }
@@ -186,7 +186,7 @@ header nav {
     position: relative;
     background-color: var(--white);
     border-radius: var(--radius);
-    box-shadow: var(--shadow);
+    box-shadow: var(--shadow)
 }
 .logotype img {
     width: 200px;
@@ -210,7 +210,7 @@ header nav menu {
 header nav menu a {
     display: block;
     padding: 10px 0;
-    transition: color 0.3s ease;
+    transition: color 0.3s ease
 }
 nav .main-btn {
     padding: 5px 20px;
@@ -248,7 +248,7 @@ nav .main-btn {
     }
     header nav menu {
         position: absolute;
-        top: 85%;
+        top: 110%;
         left: 0;
         right: 0;
         flex-direction: column;
@@ -259,7 +259,7 @@ nav .main-btn {
         box-shadow: var(--shadow);
         opacity: 0;
         visibility: hidden;
-        z-index: 101;
+        z-index: 101
     }
     header nav menu li {
         width: 100%;
