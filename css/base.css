@@ -139,6 +139,52 @@ a {
     pointer-events: none;
 }
 
+.field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid var(--gray);
+    border-radius: var(--radius);
+    outline: none;
+    background-color: var(--white);
+    color: var(--dark-green);
+    font-size: 1rem;
+}
+input:not([type="checkbox"]):focus {
+    border-color: var(--green);
+}
+input[type="checkbox"] {
+    width: 30px;
+    height: 30px;
+    accent-color: var(--green);
+    cursor: pointer;
+}
+.agreement {
+    display: flex;
+    gap: 1rem;
+}
+.password-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.password-field button {
+    position: absolute;
+    right: 20px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+.password-field button img {
+    width: 24px;
+    height: 24px;
+}
+
 .pagination {
     display: flex;
     align-items: center;
@@ -191,6 +237,9 @@ header nav img {
     width: 50px;
     height: 50px;
 }
+header nav menu li:last-child, header nav menu li:nth-last-child(2) {
+    display: none;
+} 
 .burger-menu {
     display: none;
     cursor: pointer;
@@ -322,6 +371,9 @@ footer {
         width: 100%;
         text-align: center;
     }
+    nav menu li:last-child, nav menu li:nth-last-child(2) {
+        display: inline;
+    } 
     .menu-wrapper:hover menu {
         opacity: 1;
         visibility: visible;
