@@ -310,7 +310,7 @@ nav .main-btn, nav menu li:last-child {
         width: 21%;
     }
 
-    
+
 }
 
 @media (max-width: 600px) {
@@ -417,6 +417,4 @@ nav .main-btn, nav menu li:last-child {
     .gallery-photo:nth-child(5) {
         right: -32%;
     }
-
-
 }

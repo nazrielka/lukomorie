@@ -82,15 +82,11 @@ h4 {
     font-size: 1.5rem;
     font-weight: 700;
 }
-p {
-    font-size: 1rem;
-    font-weight: 400;
-}
 .card-price {
     font-size: 1.5rem;
     font-weight: 700;
 }
-h1, h2, h3, .card-price, .copyright, header nav menu a:hover, .btn, .main-btn:hover {
+h1, h2, h3, .card-price, .copyright, a:hover, .btn, .main-btn:hover {
     background: var(--linear-green-mint);
     background-clip: text;
     color: transparent;
@@ -216,6 +212,67 @@ nav .main-btn {
     padding: 5px 20px;
 }
 
+footer {
+    width: 100%;
+    background-color: var(--dark-gray);
+    color: var(--white);
+}
+.footer-top {
+    padding: 40px 100px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-content {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 20%;
+}
+.footer-content .logotype img {
+    width: 200px;
+}
+.footer-columns {
+    display: flex;
+    gap: 10%;
+}
+.footer-column ul, .footer-column menu {
+    padding-left: 1rem;
+}
+.footer-column li, .footer-column a {
+    line-height: 150%;
+    color: var(--light-gray);
+}
+.footer-groups {
+    display: flex;
+    gap: 1rem;
+}
+.footer-groups a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--white);
+}
+.footer-groups img {
+    width: 32px;
+}
+.footer-map {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.footer-map .map img {
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+.footer-bottom {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    background-color: var(--dark-cyan);
+}
+
 @media (max-width: 1024px) {
     h1 {
         font-size: 2rem;
@@ -269,6 +326,28 @@ nav .main-btn {
         opacity: 1;
         visibility: visible;
     }
+
+    .footer-top {
+        padding: 40px 60px 20px;
+    }
+    .footer-content {
+        width: 55%;
+        gap: 1.5rem
+    }
+    .footer-columns {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .footer-groups {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .footer-groups img {
+        width: 24px;
+    }
+    .footer-map {
+        width: 30%;
+    }
 }
 
 @media (max-width: 600px) {
@@ -278,23 +357,12 @@ nav .main-btn {
     h3, h4 {
         font-size: 1rem;
     }
-    .main-btn, .btn {
-        font-size: 0.875rem;
-    }
     p, a {
         font-size: 0.675rem;
     }
-    header {
-        padding-inline: 20px;
+    .main-btn, .btn {
+        font-size: 0.875rem;
     }
-    header nav img {
-        width: 35px;
-        height: 35px;
-    }
-    header nav > a:not(.logotype) {
-        display: none;
-    }
-
     .pagination {
         gap: 0.5rem;
     }
@@ -305,5 +373,37 @@ nav .main-btn {
     .pagination .pagination-number {
         width: 30px;
         height: 30px;
+    }
+
+    header {
+        padding: 0 20px;
+    }
+    header nav img {
+        width: 35px;
+        height: 35px;
+    }
+    header nav > a:not(.logotype) {
+        display: none;
+    }
+
+    .footer-top {
+        padding: 40px 20px 30px;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .footer-content {
+        width: 100%;
+    }
+    .footer-columns {
+        gap: 1.5rem;
+    }
+    .footer-column li {
+        font-size: 0.75rem;
+    }
+    .footer-groups img {
+        width: 20px;
+    }
+    .footer-map {
+        width: 100%;
     }
 }
