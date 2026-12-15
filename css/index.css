@@ -344,10 +344,6 @@ nav .main-btn, nav menu li:last-child {
         width: 21%;
     }
 
-    .catalog-group .cards{
-        justify-content: center;
-    }
-
 
 }
 
@@ -410,6 +406,17 @@ nav .main-btn, nav menu li:last-child {
     }
 
     /* catalog */
+
+    .catalog-header a {
+        max-height: 2rem;
+        max-width: 10.3215rem;
+        margin-right: 0;
+        padding: 0.625rem 0.3125rem;
+    }
+
+    .catalog-header img {
+        max-width: 1.625rem;
+    }
 
     .reviews {
         padding: 60px 20px;

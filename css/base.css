@@ -61,6 +61,11 @@ body {
     max-width: 1920px;
     margin: 0 auto;
 }
+
+main {
+    padding: 7.5rem 6.25rem;
+}
+
 img {
     display: block;
     max-width: 100%;
@@ -400,6 +405,9 @@ footer {
     .footer-map {
         width: 30%;
     }
+    main {
+        padding: 0 3.75rem;
+    }
 }
 
 @media (max-width: 600px) {
@@ -457,5 +465,9 @@ footer {
     }
     .footer-map {
         width: 100%;
+    }
+
+    main {
+        padding: 0 1.25rem;
     }
 }

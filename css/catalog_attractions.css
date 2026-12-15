@@ -2,10 +2,6 @@ body {
     background-color: var(--white);
 }
 
-main {
-    padding: 7.5rem 6.25rem;
-}
-
 .big-text {
     color: var(--dark-green);
     font-size: 2rem;
@@ -72,6 +68,7 @@ main {
     flex-wrap: wrap;
     gap: 1.5rem;
     margin-top: 2rem;
+    justify-content: center;
 }
 
 .card {
@@ -168,7 +165,6 @@ hr {
 }
 
 .festive-set-card {
-    height: 33.1875rem;
     max-height: 33.1875rem;
 }
 
@@ -180,4 +176,47 @@ hr {
     min-width: 7.8125rem;
     width: fit-content;
 
+}
+
+@media (max-width: 1024px) {
+    .cards {
+        gap: 0.5rem;
+        flex-direction: row;
+    }
+
+    .card, .festive-set-card {
+        width: 20rem;
+        max-width: 21.8125rem;
+    }
+
+    .card img {
+        max-width: 20rem;
+        max-height: 11.5625rem;
+    }
+
+    .card-text {
+        gap: 0;
+    }
+
+    .card-info {
+        gap: 0.625rem;
+        flex: 1;
+    }
+
+    .card-text p {
+        width: fit-content;
+    }
+
+    .big-text {
+        font-size: 1.5rem;
+    }
+
+    .card-price {
+        font-size: 1rem;
+    }
+
+    .main-btn {
+        padding: 0.3125rem 2.5rem;
+        margin-top: auto;
+    }
 }
