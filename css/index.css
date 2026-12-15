@@ -71,7 +71,42 @@ nav .main-btn, nav menu li:last-child {
 }
 
 .catalog {
-    display: none;
+    margin-top: 7.875rem;
+    margin-bottom: 6.9375rem;
+}
+
+.catalog > .main-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.catalog > hr {
+    margin-top: 1.25rem;
+}
+
+.catalog-group {
+    margin-bottom: 5rem;
+}
+
+.catalog h2, .catalog-header {
+    margin-top: 1.1875rem;
+    margin-bottom: 0.6875rem;
+}
+
+.catalog-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.catalog-header a {
+    max-height: 3.3125rem;;
+    margin-right: 2.5rem;
+}
+
+.catalog-header img {
+    height: 1.5rem;
+    margin-left: 0.5rem;
 }
 
 .reviews {

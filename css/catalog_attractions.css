@@ -63,14 +63,14 @@ main {
     height: 1.3125rem;
     position: relative;
     z-index: 1;
-    left: -50px;
-    bottom: -0.8rem;
+    left: 21rem;
+    bottom: 2.1rem;
 }
 
 .cards {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.625rem;
+    gap: 1.5rem;
     margin-top: 2rem;
 }
 
@@ -80,6 +80,7 @@ main {
     border-radius: var(--radius);
     overflow: hidden;
     max-width: 25.75rem;
+    max-height: 31.9375rem;
     box-shadow: var(--shadow);
 }
 
@@ -97,9 +98,18 @@ main {
 }
 
 .card img {
-    max-width: 412px;
-    max-height: 251px;
+    max-width: 25.75rem;
+    max-height: 15.6875rem;
     object-fit: cover;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid var(--green);
+}
+
+.card-info hr {
+    border-top: 1px solid var(--green);
 }
 
 .tegs {
@@ -132,14 +142,15 @@ main {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    gap: 3.5rem;
+    gap: 0.625rem;
+    max-width: 23.25rem;
 }
 
-.none-p {
-    display: none;
+.card-text p {
+    width: 11.3125rem;
 }
 
-.card span {
+.rating {
     background-color: var(--accent-yellow);
     color: #0D4749;
     font-size: 1.5rem;
@@ -154,4 +165,19 @@ main {
     z-index: 2;
     top: -14.5rem;
     left: 21rem;
+}
+
+.festive-set-card {
+    height: 33.1875rem;
+    max-height: 33.1875rem;
+}
+
+.festive-set-card .card-text {
+    justify-content: normal;
+}
+
+.festive-set-card .card-text p{
+    min-width: 7.8125rem;
+    width: fit-content;
+
 }
