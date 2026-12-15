@@ -25,3 +25,21 @@ nav > a:nth-last-child(2), nav menu li:nth-last-child(2) {
 .auth form p {
     text-align: center;
 }
+@media (max-width: 1024px) {
+    .auth {
+        padding: 140px 60px 40px;
+    }
+
+    .auth form {
+        max-width: 550px;
+        gap: 1rem;
+    }
+}
+@media (max-width: 600px) {
+    .auth {
+        padding: 120px 20px 40px;
+    }
+    .auth form {
+        padding: 25px 20px;
+    }
+}
