@@ -2,6 +2,13 @@ body {
     background-color: var(--white);
 }
 
+.page-up {
+    margin: 10rem 0 0;
+}
+
+header {
+    top: 1rem;
+}
 .big-text {
     color: var(--dark-green);
     font-size: 2rem;
@@ -9,6 +16,10 @@ body {
 
 .sorted {
     padding: 0.625rem 0;
+}
+
+.filters, .price-sort {
+    order: 2
 }
 
 .sorted, .filters, .price-sort {
@@ -45,6 +56,7 @@ body {
 
 .search-input{
     display: flex;
+    order: 1;
 }
 
 .search-input input {
@@ -179,6 +191,34 @@ hr {
 }
 
 @media (max-width: 1024px) {
+    .sorted {
+        flex-direction: column;
+        gap: 0.625rem;
+    }
+
+    .page-up {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center;
+    }
+
+    .sorted, .filters, .price-sort {
+        align-items: normal;
+        justify-content: normal;
+    }
+
+    .search-input input {
+        width: 40.5rem;
+        height: 2.25rem;
+    }
+
+    .search-input img {
+        left: 92%;
+        bottom: 1.8rem;
+    }
+
     .cards {
         gap: 0.5rem;
         flex-direction: row;
