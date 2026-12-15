@@ -138,6 +138,9 @@ a {
     cursor: not-allowed;
     pointer-events: none;
 }
+button {
+    font-family: inherit;
+}
 
 .field {
     width: 100%;
@@ -166,6 +169,7 @@ input[type="checkbox"] {
 }
 .agreement {
     display: flex;
+    align-items: center;
     gap: 1rem;
 }
 .password-field {
@@ -413,8 +417,32 @@ footer {
         font-size: 0.675rem;
     }
     .main-btn, .btn {
-        font-size: 0.875rem;
+        font-size: 0.825rem;
     }
+
+    .field label {
+        font-size: 0.825rem;
+    }
+    input:not([type="checkbox"]) {
+        padding: 10px 15px;
+        font-size: 0.825rem;
+    }
+    .password-field input {
+        padding-right: 45px;
+    }
+    .password-field button {
+        right: 15px;
+    }
+    .password-field button img {
+        width: 20px;
+    }
+    .agreement {
+        gap: 0.5rem;
+    }
+    .agreement label {
+        font-size: 0.75rem;
+    }
+
     .pagination {
         gap: 0.5rem;
     }
