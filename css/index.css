@@ -34,8 +34,6 @@ nav .main-btn, nav menu li:last-child {
 }
 .hero-image {
     width: 40%;
-}
-.hero-image img {
     aspect-ratio: 1.25;
     object-fit: cover;
     border-radius: var(--radius);
@@ -145,10 +143,8 @@ nav .main-btn, nav menu li:last-child {
     background-color: var(--white);
     border-radius: var(--radius)
 }
-.review-image {
+.review-image, .avatar{
     width: 45%;
-}
-.review-image img, .avatar img {
     aspect-ratio: 1;
     object-fit: cover;
     border-radius: 50%;
@@ -216,8 +212,6 @@ nav .main-btn, nav menu li:last-child {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-}
-.gallery-photo img {
     object-fit: cover;
     border-radius: var(--radius)
 }
@@ -226,7 +220,7 @@ nav .main-btn, nav menu li:last-child {
     width: 44%;
     z-index: 2;
 }
-.gallery-photo:nth-child(3) img {
+.gallery-photo:nth-child(3) {
     aspect-ratio: 1.5;
 }
 .gallery-photo:nth-child(2) {
@@ -265,8 +259,6 @@ nav .main-btn, nav menu li:last-child {
     }
     .hero-image {
         width: 30%;
-    }
-    .hero-image img {
         aspect-ratio: 0.5;
     }
     
@@ -288,8 +280,6 @@ nav .main-btn, nav menu li:last-child {
     .about-us-card h3 {
         font-size: 1.5rem;
     }
-
-    /* catalog */
 
     .reviews {
         padding: 60px;
@@ -362,8 +352,6 @@ nav .main-btn, nav menu li:last-child {
     }
     .hero-image {
         width: 100%;
-    }
-    .hero-image img {
         aspect-ratio: 2.5;
     }
     .hero-content {
@@ -408,8 +396,6 @@ nav .main-btn, nav menu li:last-child {
     .about-us-card p {
         font-size: 0.75rem;
     }
-
-    /* catalog */
 
     .reviews {
         padding: 60px 20px;

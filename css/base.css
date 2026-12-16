@@ -97,7 +97,7 @@ a {
     text-decoration: none;
     color: var(--dark-green)
 }
-.date {
+.date, dd {
     font-size: 0.875rem;
     color: var(--gray);
 }
@@ -315,7 +315,7 @@ footer {
     align-items: center;
     gap: 10px;
 }
-.footer-map .map img {
+.footer-map .map{
     object-fit: cover;
     border-radius: var(--radius);
 }

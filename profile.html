@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logotype">
+                <img src="img/logotype.svg" alt="Лукоморье">
+            </a>
+            <div class="menu-wrapper">
+                <img src="img/icons/menu-icon.svg" alt="Меню" class="burger-menu">
+                <menu>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog_attractions.html">Аттракционы</a></li>
+                    <li><a href="catalog_celebrations.html">Праздники</a></li>
+                    <li><a href="#">Профиль</a></li>
+                    <li><a href="login.html">Вход</a></li>
+                </menu>
+            </div>
+            <a href="#"><img src="img/icons/profil-icon.svg" alt="Профиль"></a>
+            <a href="login.html" class="main-btn">Вход</a>
+        </nav>
+    </header>
+    <main>
+        <section class="profile">
+            <div class="profile-header">
+                <h1>Мой профиль</h1>
+                <a href="login.html" class="btn">Выйти</a>
+            </div>
+            <div class="profile-content">
+                <aside class="client-sidebar">
+                    <img src="img/images/profile-avatar.jpg" alt="Аватар клиента" class="avatar">
+                    <div class="profile-name">
+                        <h3>Бокатанов Назар</h3>
+                        <button>
+                            <img src="img/icons/change-icon.svg" alt="Кнопка Изменить">
+                        </button>
+                    </div>
+                    <dl>
+                        <dt>Телефон</dt>
+                        <dd>89527550468</dd>
+                        <dt>Электронная почта</dt>
+                        <dd>bokatan8nazar@gmail.com</dd>
+                    </dl>
+                    <button class="btn show-btn">Карта лояльности
+                        <img src="img/icons/profil-icon.svg" alt="">
+                    </button>
+                    <div class="loyalty-card">
+                        <img src="img/images/attraction_4.png" alt="Карта лояльности" class="loyalty-image">
+                        <h4>Карта лояльности</h4>
+                        <div class="loyalty-level">
+                            <div class="progress">
+                                <span>1 уровень</span>
+                                <span>80/100</span>
+                            </div>
+                            <span>2 уровень</span>
+                        </div>
+                        <div class="loyalty-presents">
+                            <dl>
+                                <dt>Следующая награда:</dt>
+                                <dd>- бесплатный аквагрим на празднике</dd>
+                                <dt>Мои награды:</dt>
+                                <dd>- бесплатная игрушкв</dd>
+                                <dd>- бесплатная игрушкв</dd>
+                                <dd>- бесплатная игрушкв</dd>
+                            </dl>
+                            <button class="main-btn">Применить награды</button>
+                        </div>
+                    </div>
+                </aside>
+                <section class="orders">
+                    <div class="orders-active">
+                        <h2>Активные заказы</h2>
+                        <div class="orders-list">
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Выпускной 1Ъ</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">5099 ₽</span>
+                                </div>
+                                <a href="order_detail.html" class="main-btn">Просмотреть</a>
+                            </article>
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Билет №42</h3>
+                                    <button>
+                                        <img src="img/icons/change-icon.svg" alt="Кнопка Изменить">
+                                    </button>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Не оплачен</p>
+                                    <span class="card-price">5599 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <button class="main-btn">Оплатить</button>
+                                    <button class="btn">Отменить</button>
+                                </div>
+                            </article>
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Билет №122</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">599 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <a class="main-btn">Скачать</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-arrow"><img src="img/icons/arrow-left-icon.svg"
+                                    alt=""></button>
+                            <button class="pagination-number">1</button>
+                            <button class="pagination-number current-number">2</button>
+                            <button class="pagination-number">3</button>
+                            <button class="pagination-arrow"><img src="img/icons/arrow-right-icon.svg"
+                                    alt=""></button>
+                        </div>
+                    </div>
+                    <div class="orders-ready">
+                        <h2>Совершенные заказы</h2>
+                        <aside class="sorted">
+                            <div class="filters">
+                                <p class="big-text">Фильтрация:</p>
+                                <button class="main-btn">Батуты</button>
+                                <button class="main-btn">3-12 лет</button>
+                                <button class="main-btn">Выездной</button>
+                                <button class="main-btn">Лето</button>
+                                <button class="main-btn filter-button">Изменить</button>
+                            </div>
+                            <div class="price-sort">
+                                <p class="big-text">Сортировка:</p>
+                                <button class="main-btn">Бюджетные</button>
+                                <button class="filter-button main-btn">Изменить</button>
+                            </div>
+                        </aside>
+                        <div class="orders-list">
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Выпускной 1Ъ</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">5099 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <a href="order_detail.html" class="main-btn">Просмотреть</a>
+                                </div>
+                            </article>
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Билет №42</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">5599 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <a href="order_detail.html" class="main-btn">Просмотреть</a>
+                                </div>
+                            </article>
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Билет №122</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">599 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <a href="order_detail.html" class="main-btn">Просмотреть</a>
+                                </div>
+                            </article>
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Выпускной 1Ъ</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">5099 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <a href="order_detail.html" class="main-btn">Просмотреть</a>
+                                </div>
+                            </article>
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Билет №42</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">5599 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <a href="order_detail.html" class="main-btn">Просмотреть</a>
+                                </div>
+                            </article>
+                            <article class="order-card">
+                                <div class="card-name">
+                                    <h3>Билет №122</h3>
+                                </div>
+                                <time class="date">26 октября 2026 / с 12:00 до 17:00</time>
+                                <p>г. Томск, ул. Пушкина, д. 1 - выездной</p>
+                                <div class="order-status">
+                                    <p>Оплачен</p>
+                                    <span class="card-price">599 ₽</span>
+                                </div>
+                                <div class="actions">
+                                    <a href="order_detail.html" class="main-btn">Просмотреть</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-arrow"><img src="img/icons/arrow-left-icon.svg"
+                                    alt=""></button>
+                            <button class="pagination-number">1</button>
+                            <button class="pagination-number current-number">2</button>
+                            <button class="pagination-number">3</button>
+                            <button class="pagination-arrow"><img src="img/icons/arrow-right-icon.svg"
+                                    alt=""></button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-top">
+            <div class="footer-content">
+                <a href="index.html" class="logotype">
+                    <img src="img/logotype.svg" alt="Лукоморье">
+                </a>
+                <div class="footer-columns">
+                    <div class="footer-column">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li>Адрес: г. Томск, ул. Пушкина, д. 1</li>
+                            <li>Телефон: 8 952 888-88-88</li>
+                            <li>Режим работы: с 10:00 до 20:00, ежедневно</li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Навигация</h4>
+                        <nav>
+                            <menu>
+                                <li><a href="index.html">Главная</a></li>
+                                <li><a href="catalog_attractions.html">Аттракционы</a></li>
+                                <li><a href="catalog_celebrations.html">Праздники</a></li>
+                                <li><a href="#">Профиль</a></li>
+                            </menu>
+                        </nav>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Документы</h4>
+                        <ul>
+                            <li><a href="#">Оферта</a></li>
+                            <li><a href="#">Политика конфиденциальности</a></li>
+                            <li><a href="#">Правила посещения</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-groups">
+                    <a href="#"><img src="img/icons/max-icon.svg" alt="МАХ"> Наш канал в MAХ</a>
+                    <a href="#"><img src="img/icons/vk-icon.svg" alt="ВКонтакте"> Наше сообщество во ВКонтакте</a>
+                </div>
+            </div>
+            <div class="footer-map">
+                <img src="img/images/location.png" alt="Яндекс карта" class="map">
+                <h4>Мы на карте</h4>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">© Лукоморье, 2026. Все права защищены</p>
+        </div>
+    </footer>
+</body>
+</html>
