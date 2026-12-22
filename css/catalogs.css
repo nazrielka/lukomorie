@@ -1,0 +1,106 @@
+.catalog {
+    padding: 240px 100px 0;
+    background-color: var(--white);
+}
+.catalog-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    border-top: 1px solid var(--green);
+    gap: 1rem;
+}
+.catalog-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1rem;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    padding-bottom: 1rem;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow)
+}
+.card-image {
+    position: relative;
+}
+.card img {
+    aspect-ratio: 1.5;
+    object-fit: cover;
+    border-radius: var(--radius) var(--radius) 0 0;
+}
+.rating {
+    padding: 10px;
+    background-color: var(--accent-yellow);
+    border-radius: var(--radius);
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 1.5rem;
+}
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+}
+.tags span {
+    padding: 5px 10px;
+    border-radius: var(--radius);
+}
+.tags span:first-child {
+    background-color: var(--accent-pink);
+}
+.tags span:nth-child(2) {
+    background-color: var(--accent-yellow);
+}
+.tags span:last-child {
+    background-color: var(--accent-blue);
+}
+.card-info {
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card-info ul {
+    list-style-type: '- ';
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+    border-top: 1px solid var(--green)
+}
+.filter-panel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 2rem;
+}
+.filter {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.filters span {
+    padding: 5px 5px;
+    background-color: var(--accent-pink);
+    border-radius: var(--radius);
+}
+.filter-panel .main-btn {
+    padding: 5px;
+    font-size: 1rem;
+}

@@ -1,224 +1,228 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Каталог аттракционов</title>
     <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="css/catalog_attractions.css">
+    <link rel="stylesheet" href="css/catalogs.css">
 </head>
+
 <body>
-<header>
-    <nav>
-        <a href="#" class="logotype">
-            <img src="img/logotype.svg" alt="Лукоморье">
-        </a>
-        <div class="menu-wrapper">
-            <img src="img/icons/menu-icon.svg" alt="Меню" class="burger-menu">
-            <menu>
-                <li><a href="#">Главная</a></li>
-                <li><a href="catalog_attractions.html">Аттракционы</a></li>
-                <li><a href="catalog_celebrations.html">Праздники</a></li>
-                <li><a href="profile.html">Профиль</a></li>
-                <li><a href="login.html">Вход</a></li>
-            </menu>
-        </div>
-        <a href="profile.html"><img src="img/icons/profil-icon.svg" alt="Профиль"></a>
-        <a href="login.html" class="main-btn">Вход</a>
-    </nav>
-</header>
-<main>
-    <section>
-        <div class="page-up">
-            <h1>Аттракционы</h1>
-            <aside class="sorted">
-                <div class="filters">
-                    <p class="big-text">Фильтрация:</p>
-                    <button class="main-btn">Батуты</button>
-                    <button class="main-btn">3-12 лет</button>
-                    <button class="main-btn">Выездной</button>
-                    <button class="main-btn">Лето</button>
-                    <button class="main-btn filter-button">Изменить</button>
+    <header>
+        <nav>
+            <a href="index.html" class="logotype">
+                <img src="img/logotype.svg" alt="Лукоморье">
+            </a>
+            <div class="menu-wrapper">
+                <img src="img/icons/menu-icon.svg" alt="Меню" class="burger-menu">
+                <menu>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog_attractions.html">Аттракционы</a></li>
+                    <li><a href="catalog_celebrations.html">Праздники</a></li>
+                    <li><a href="profile.html">Профиль</a></li>
+                    <li><a href="login.html">Вход</a></li>
+                </menu>
+            </div>
+            <a href="profile.html"><img src="img/icons/profil-icon.svg" alt="Профиль"></a>
+        </nav>
+    </header>
+    <main>
+        <section class="catalog">
+            <h2>Аттракционы</h2>
+            <aside class="filter-panel">
+                <div class="filter">
+                    <h4>Фильтрация:</h4>
+                    <div class="filters">
+                        <span>Батуты</span>
+                        <span>3-12 лет</span>
+                        <span>Выездной</span>
+                        <button class="main-btn">Изменить</button>
+                    </div>
                 </div>
-                <div class="price-sort">
-                    <p class="big-text">Сортировка:</p>
-                    <button class="main-btn">Бюджетные</button>
-                    <button class="filter-button main-btn">Изменить</button>
+                <div class="filter">
+                    <h4>Сортировка:</h4>
+                    <div class="filters">
+                        <span>Бюджетные</span>
+                        <button class="main-btn">Изменить</button>
+                    </div>
                 </div>
-                <div class="search-input">
-                    <label for="search-row">
-                        <input id="search-row" class="search" placeholder="Поиск...">
-                        <img src="img/icons/search-icon-default.svg" alt="Поиск">
-                    </label>
-                </div>
+                <input type="search" class="field">
             </aside>
-        </div>
-        <div class="catalog-group">
-            <div class="cards">
-                <article class="card">
-                    <img src="img/images/attraction_3.png" alt="Надувной батут 1">
-                    <span class="rating">5,0</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-pink">Площадка</p>
-                            <p class="teg-accent-yellow">Лето</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_3.png" alt="Аттракцион">
+                            <span class="rating">5,0</span>
+                            <div class="tags">
+                                <span>Площадка</span>
+                                <span>Лето</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Надувной батут</p>
-                        <p class="card-price">399 ₽ / 20 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- до 12 человек</p>
-                            <p>- от 6 до 12 лет</p>
-                            <p>- 20 минут</p>
+                        <div class="card-info">
+                            <h4>Надувной батут</h4>
+                            <p class="card-price">399 ₽ / 20 минут</p>
+                            <ul>
+                                <li>до 12 человек</li>
+                                <li>от 6 до 12 лет</li>
+                                <li>20 минут</li>
+                            </ul>
+                            <a href="order_ticket.html" class="main-btn">Купить билет</a>
                         </div>
-                        <button class="main-btn">Купить билет</button>
-                    </div>
-                </article>
-                <article class="card">
-                    <img src="img/images/attraction_5.png" alt="Надувной батут 2">
-                    <span class="rating">4,9</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-pink">Выездной</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_1.jpg" alt="Аттракцион">
+                            <span class="rating">4,9</span>
+                            <div class="tags">
+                                <span>Площадка</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Надувной батут</p>
-                        <p class="card-price">200 ₽ / 7 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- до 5 человек</p>
-                            <p>- от 6 лет</p>
-                            <p>- выездной</p>
+                        <div class="card-info">
+                            <h4>Карусель</h4>
+                            <p class="card-price">344 ₽ / 10 минут</p>
+                            <ul>
+                                <li>до 8 человек</li>
+                                <li>от 6 до 12 лет</li>
+                                <li>10 минут</li>
+                                <li>средняя скорость</li>
+                            </ul>
+                            <a href="order_ticket.html" class="main-btn">Купить билет</a>
                         </div>
-                        <button class="main-btn">Заказать</button>
-                    </div>
-                </article>
-                <article class="card">
-                    <img src="img/images/attraction_1.jpg" alt="Карусель">
-                    <span class="rating">5,0</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-pink">Площадка</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_2.jpg" alt="Аттракцион">
+                            <span class="rating">5,0</span>
+                            <div class="tags">
+                                <span>Площадка</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Карусель</p>
-                        <p class="card-price">300 ₽ / 5 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- до 12 человек</p>
-                            <p>- от 6 до 12 лет</p>
-                            <p>- выездной</p>
-                            <p>- средняя скорость</p>
+                        <div class="card-info">
+                            <h4>Картинг</h4>
+                            <p class="card-price">999 ₽ / 15 минут</p>
+                            <ul>
+                                <li>до 8 человек</li>
+                                <li>от 9 до 16 лет</li>
+                                <li>10 минут</li>
+                                <li>высокая скорость</li>
+                            </ul>
+                            <a href="order_ticket.html" class="main-btn">Купить билет</a>
                         </div>
-                        <button class="main-btn">Купить билет</button>
-                    </div>
-                </article>
-                <article class="card">
-                    <img src="img/images/attraction_2.jpg" alt="Крейзи-карт">
-                    <span class="rating">5,0</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-yellow">Лето</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_5.png" alt="Аттракцион">
+                            <span class="rating">5,0</span>
+                            <div class="tags">
+                                <span>Выездной</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Крейзи-карт</p>
-                        <p class="card-price">1000 ₽ / 20 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- от 9 до 14 лет</p>
-                            <p>- выездной</p>
-                            <p>- скоростной</p>
+                        <div class="card-info">
+                            <h4>Батут</h4>
+                            <p class="card-price">500 ₽ / 15 минут</p>
+                            <ul>
+                                <li>для 2-4 человек</li>
+                                <li>от 9 до 16 лет</li>
+                                <li>10 минут</li>
+                                <li>нагрузка до 300кг</li>
+                            </ul>
+                            <a href="order_celebration.html" class="main-btn">Заказать</a>
                         </div>
-                        <button class="main-btn">Заказать</button>
-                    </div>
-                </article>
-            </div>
-            <div class="cards">
-                <article class="card">
-                    <img src="img/images/attraction_3.png" alt="Надувной батут 1">
-                    <span class="rating">5,0</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-pink">Площадка</p>
-                            <p class="teg-accent-yellow">Лето</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_3.png" alt="Аттракцион">
+                            <span class="rating">5,0</span>
+                            <div class="tags">
+                                <span>Площадка</span>
+                                <span>Лето</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Надувной батут</p>
-                        <p class="card-price">399 ₽ / 20 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- до 12 человек</p>
-                            <p>- от 6 до 12 лет</p>
-                            <p>- 20 минут</p>
+                        <div class="card-info">
+                            <h4>Надувной батут</h4>
+                            <p class="card-price">399 ₽ / 20 минут</p>
+                            <ul>
+                                <li>до 12 человек</li>
+                                <li>от 6 до 12 лет</li>
+                                <li>20 минут</li>
+                            </ul>
+                            <a href="order_ticket.html" class="main-btn">Купить билет</a>
                         </div>
-                        <button class="main-btn">Купить билет</button>
-                    </div>
-                </article>
-                <article class="card">
-                    <img src="img/images/attraction_5.png" alt="Надувной батут 2">
-                    <span class="rating">4,9</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-pink">Выездной</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_1.jpg" alt="Аттракцион">
+                            <span class="rating">4,9</span>
+                            <div class="tags">
+                                <span>Площадка</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Надувной батут</p>
-                        <p class="card-price">200 ₽ / 7 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- до 5 человек</p>
-                            <p>- от 6 лет</p>
-                            <p>- выездной</p>
+                        <div class="card-info">
+                            <h4>Карусель</h4>
+                            <p class="card-price">344 ₽ / 10 минут</p>
+                            <ul>
+                                <li>до 8 человек</li>
+                                <li>от 6 до 12 лет</li>
+                                <li>10 минут</li>
+                                <li>средняя скорость</li>
+                            </ul>
+                            <a href="order_ticket.html" class="main-btn">Купить билет</a>
                         </div>
-                        <button class="main-btn">Заказать</button>
-                    </div>
-                </article>
-                <article class="card">
-                    <img src="img/images/attraction_1.jpg" alt="Карусель">
-                    <span class="rating">5,0</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-pink">Площадка</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_2.jpg" alt="Аттракцион">
+                            <span class="rating">5,0</span>
+                            <div class="tags">
+                                <span>Площадка</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Карусель</p>
-                        <p class="card-price">300 ₽ / 5 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- до 12 человек</p>
-                            <p>- от 6 до 12 лет</p>
-                            <p>- выездной</p>
-                            <p>- средняя скорость</p>
+                        <div class="card-info">
+                            <h4>Картинг</h4>
+                            <p class="card-price">999 ₽ / 15 минут</p>
+                            <ul>
+                                <li>до 8 человек</li>
+                                <li>от 9 до 16 лет</li>
+                                <li>10 минут</li>
+                                <li>высокая скорость</li>
+                            </ul>
+                            <a href="order_ticket.html" class="main-btn">Купить билет</a>
                         </div>
-                        <button class="main-btn">Купить билет</button>
-                    </div>
-                </article>
-                <article class="card">
-                    <img src="img/images/attraction_2.jpg" alt="Крейзи-карт">
-                    <span class="rating">5,0</span>
-                    <div class="card-info">
-                        <div class="tegs">
-                            <p class="teg-accent-yellow">Лето</p>
-                            <p class="teg-accent-blue">Популярное</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="img/images/attraction_5.png" alt="Аттракцион">
+                            <span class="rating">5,0</span>
+                            <div class="tags">
+                                <span>Выездной</span>
+                                <span>Популярное</span>
+                            </div>
                         </div>
-                        <p class="big-text">Крейзи-карт</p>
-                        <p class="card-price">1000 ₽ / 20 минут</p>
-                        <hr>
-                        <div class="card-text">
-                            <p>- от 9 до 14 лет</p>
-                            <p>- выездной</p>
-                            <p>- скоростной</p>
+                        <div class="card-info">
+                            <h4>Батут</h4>
+                            <p class="card-price">500 ₽ / 15 минут</p>
+                            <ul>
+                                <li>для 2-4 человек</li>
+                                <li>от 9 до 16 лет</li>
+                                <li>10 минут</li>
+                                <li>нагрузка до 300кг</li>
+                            </ul>
+                            <a href="order_celebration.html" class="main-btn">Заказать</a>
                         </div>
-                        <button class="main-btn">Заказать</button>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-</main>
-<footer>
+                    </article>
+                </div>
+        </section>
+    </main>
+    <footer>
         <div class="footer-top">
             <div class="footer-content">
                 <a href="#" class="logotype">
@@ -268,4 +272,5 @@
         </div>
     </footer>
 </body>
+
 </html>
