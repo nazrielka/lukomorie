@@ -1,5 +1,5 @@
 .catalog {
-    padding: 240px 100px 0;
+    padding: 240px 100px 80px;
     background-color: var(--white);
 }
 .catalog-group {
@@ -15,12 +15,13 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
     padding-top: 1rem;
 }
 .cards {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
+    gap: 2rem;
     padding-bottom: 1rem;
 }
 .card {
@@ -89,18 +90,67 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     margin-bottom: 2rem;
+    align-items: center;
 }
 .filter {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 1rem;
 }
+.filters {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
 .filters span {
     padding: 5px 5px;
+    display: flex;
+    align-items: center;
+    color: var(--white);
     background-color: var(--accent-pink);
     border-radius: var(--radius);
 }
 .filter-panel .main-btn {
     padding: 5px;
     font-size: 1rem;
+}
+
+@media (max-width: 1024px) {
+    .catalog {
+        padding: 200px 60px 80px;
+    }
+    .filter {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .filter-panel {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+}
+@media (max-width: 600px) {
+    .catalog {
+        padding: 160px 20px 80px;
+    }
+    h2 {
+        margin-bottom: 1rem;
+    }
+    h4, .tag {
+        font-size: 1rem;
+    }
+    .cards, .filter-panel {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .filter {
+        gap: 0.5rem;
+    }
+    .filters {
+        gap: 0.5rem;
+    }
 }
