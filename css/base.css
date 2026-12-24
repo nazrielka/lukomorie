@@ -1,8 +1,8 @@
 :root {
     --dark-green: #0F2F0F;
     --dark-gray: #666666;
-    --gray: #999999;
-    --light-gray: #EBEBEB;
+    --gray: #606F68;
+    --light-gray: #F1F6F2;
     --white: #FAFAFA;
     --accent-pink: #FFA5A5;
     --accent-blue: #AAFFEE;
@@ -10,8 +10,9 @@
     --green: #85DE85;
     --dark-cyan: #0D4749;
     --linear-green-mint: linear-gradient(to right, var(--green), #44CF99);
-    --shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
-    --radius: 50px;
+
+    --shadow: 0 6px 24px rgba(15, 47, 15, 0.12);
+    --radius: 32px;
 }
 @font-face {
     font-family: 'Nunito';
@@ -49,6 +50,7 @@
 html {
     font-size: 16px;
     scroll-behavior: smooth;
+    scroll-padding-top: 120px;
 }
 body {
     font-family: 'Nunito', sans-serif;
@@ -63,11 +65,11 @@ img {
     max-width: 100%;
 }
 h1 {
-    font-size: 4rem;
+    font-size: clamp(2rem, 3.4vw, 4rem);
     font-weight: 900;
 }
 h2 {
-    font-size: 3rem;
+    font-size: clamp(2rem, 2.8vw, 3rem);
     font-weight: 700;
 }
 h3 {
@@ -89,7 +91,7 @@ h1, h2, h3, .card-price, .copyright, a:hover, .btn, .main-btn:hover {
 }
 a {
     font-size: 1rem;
-    font-weight: 200;
+    font-weight: 400;
     text-decoration: none;
     color: var(--dark-green)
 }
@@ -103,8 +105,9 @@ a {
     align-items: center;
     padding: 10px 20px;
     border-radius: var(--radius);
-    font-size: 1.5rem;
-    font-weight: 400;
+    font-size: 1.125rem;
+    text-align: center;
+    font-weight: 700;
     cursor: pointer;
 }
 .main-btn {
@@ -133,7 +136,7 @@ a {
     cursor: not-allowed;
     pointer-events: none;
 }
-button {
+button, input, select {
     font-family: inherit;
 }
 .field {
@@ -142,7 +145,7 @@ button {
     flex-direction: column;
     gap: 0.5rem;
 }
-input:not([type="checkbox"]) {
+select, input:not([type="checkbox"]) {
     width: 100%;
     padding: 15px 20px;
     border: 1px solid var(--gray);
@@ -152,12 +155,13 @@ input:not([type="checkbox"]) {
     color: var(--dark-green);
     font-size: 1rem;
 }
-input:not([type="checkbox"]):focus {
+select:focus, input:not([type="checkbox"]):focus {
     border-color: var(--green);
 }
 input[type="checkbox"] {
-    width: 30px;
-    height: 30px;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
     accent-color: var(--green);
     cursor: pointer;
 }
@@ -170,6 +174,9 @@ input[type="checkbox"] {
     position: relative;
     display: flex;
     align-items: center;
+}
+.password-field input:not([type="checkbox"]) {
+    padding-right: 55px;
 }
 .password-field button {
     position: absolute;
@@ -214,7 +221,7 @@ header {
     width: 100%;
     max-width: 1920px;
     position: fixed;
-    padding: 2.5rem 3.75rem 0;
+    padding: 24px 5% 0;
     z-index: 100;
 }
 header nav {
@@ -234,9 +241,6 @@ header nav img {
     width: 50px;
     height: 50px;
 }
-header nav menu li:last-child, header nav menu li:nth-last-child(2) {
-    display: none;
-} 
 .burger-menu {
     display: none;
     cursor: pointer;
@@ -259,11 +263,11 @@ nav .main-btn {
 }
 footer {
     width: 100%;
-    background-color: var(--dark-gray);
+    background-color: #28463D;
     color: var(--white);
 }
 .footer-top {
-    padding: 40px 100px 20px;
+    padding: 48px 5% 36px;
     display: flex;
     justify-content: space-between;
 }
@@ -271,14 +275,14 @@ footer {
     width: 70%;
     display: flex;
     flex-direction: column;
-    gap: 20%;
+    gap: 2rem;
 }
 .footer-content .logotype img {
     width: 200px;
 }
 .footer-columns {
     display: flex;
-    gap: 10%;
+    gap: 5%;
 }
 .footer-column ul, .footer-column menu {
     padding-left: 1rem;
@@ -311,6 +315,9 @@ footer {
     object-fit: cover;
     border-radius: var(--radius);
 }
+.copyright, .footer-column a:hover, .footer-groups a:hover {
+    color: var(--accent-blue);
+}
 .footer-bottom {
     padding: 10px;
     display: flex;
@@ -334,7 +341,7 @@ footer {
         font-size: 0.75rem;
     }
     header {
-        padding-inline: 60px;
+        padding: 20px 5% 0;
     }
     .logotype img {
         width: 150px;
@@ -365,15 +372,12 @@ footer {
         width: 100%;
         text-align: center;
     }
-    nav menu li:last-child, nav menu li:nth-last-child(2) {
-        display: inline;
-    } 
     .menu-wrapper:hover menu {
         opacity: 1;
         visibility: visible;
     }
     .footer-top {
-        padding: 40px 60px 20px;
+        padding: 36px 5%;
     }
     .footer-content {
         width: 55%;
@@ -402,7 +406,7 @@ footer {
         font-size: 1.25rem;
     }
     p, a {
-        font-size: 0.675rem;
+        font-size: 0.875rem;
     }
     .main-btn, .btn {
         font-size: 1rem;
@@ -410,7 +414,7 @@ footer {
     .field label {
         font-size: 0.825rem;
     }
-    input:not([type="checkbox"]) {
+    select, input:not([type="checkbox"]) {
         padding: 10px 15px;
         font-size: 0.825rem;
     }
@@ -429,7 +433,6 @@ footer {
     .agreement label {
         font-size: 0.75rem;
     }
-
     .pagination {
         gap: 0.5rem;
     }
@@ -442,14 +445,32 @@ footer {
         height: 30px;
     }
     header {
-        padding: 0 20px;
+        padding: 12px 20px;
+    }
+    header nav {
+        padding: 10px 14px;
+        gap: 12px;
+    }
+    header .logotype {
+        min-width: 0;
+    }
+    header .logotype img {
+        object-fit: contain;
+    }
+    header .menu-wrapper {
+        order: 1;
+        flex-shrink: 0;
+    }
+    header nav > a:last-child {
+        flex-shrink: 0;
+        margin-left: auto;
+    }
+    header nav .main-btn {
+        padding: 5px 12px;
     }
     header nav img {
         width: 35px;
         height: 35px;
-    }
-    header nav > a:not(.logotype) {
-        display: none;
     }
     .footer-top {
         padding: 40px 20px 30px;
