@@ -36,7 +36,7 @@
                 <form action="order_detail.html">
                     <div class="field">
                         <label for="service">Праздничный набор</label>
-                        <select id="service" name="service">
+                        <select id="service">
                             <option>Вечеринка — 5000 ₽ / 2 часа</option>
                             <option>Пика-пика — 9999 ₽ / 1 час</option>
                             <option>Лучший день — 3000 ₽ / 1 час</option>
@@ -46,18 +46,18 @@
                     <div class="order-fields">
                         <div class="field">
                             <label for="date">Дата посещения</label>
-                            <input type="date" id="date" name="date" required>
+                            <input type="date" id="date" required>
                         </div>
                         <div class="field">
                             <label for="time">Начало</label>
-                            <input type="time" id="time" name="time" max="19:00" min="10:00" required>
+                            <input type="time" id="time" max="19:00" min="10:00" required>
                         </div>
                     </div>
                     <div class="field">
                         <label for="count">Количество гостей</label>
-                        <input type="number" id="count" name="count" min="1" value="1" required>
+                        <input type="number" id="count" min="1" value="1" required>
                     </div>
-                    <button class="main-btn">Посмотреть детали</button>
+                    <button class="main-btn">Посмотреть пример заказа</button>
                 </form>
             </div>
         </section>
@@ -111,6 +111,5 @@
             <p class="copyright">© Лукоморье, 2026. Все права защищены</p>
         </div>
     </footer>
-    <script src="js/orders.js"></script>
 </body>
 </html>
