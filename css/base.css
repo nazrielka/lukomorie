@@ -10,11 +10,9 @@
     --green: #85DE85;
     --dark-cyan: #0D4749;
     --linear-green-mint: linear-gradient(to right, var(--green), #44CF99);
-
     --shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
     --radius: 50px;
 }
-
 @font-face {
     font-family: 'Nunito';
     src: url('../fonts/Nunito-ExtraLight.ttf');
@@ -43,7 +41,6 @@
     font-style: normal;
     font-display: swap;
 }
-
 * {
     margin: 0;
     padding: 0;
@@ -65,7 +62,6 @@ img {
     display: block;
     max-width: 100%;
 }
-
 h1 {
     font-size: 4rem;
     font-weight: 900;
@@ -140,7 +136,6 @@ a {
 button {
     font-family: inherit;
 }
-
 .field {
     width: 100%;
     display: flex;
@@ -215,7 +210,6 @@ input[type="checkbox"] {
     color: var(--white);
     background: var(--linear-green-mint);
 }
-
 header {
     width: 100%;
     max-width: 1920px;
@@ -263,7 +257,6 @@ header nav menu a {
 nav .main-btn {
     padding: 5px 20px;
 }
-
 footer {
     width: 100%;
     background-color: var(--dark-gray);
@@ -324,7 +317,6 @@ footer {
     justify-content: center;
     background-color: var(--dark-cyan);
 }
-
 @media (max-width: 1024px) {
     h1 {
         font-size: 2rem;
@@ -341,7 +333,6 @@ footer {
     .date {
         font-size: 0.75rem;
     }
-
     header {
         padding-inline: 60px;
     }
@@ -381,7 +372,6 @@ footer {
         opacity: 1;
         visibility: visible;
     }
-
     .footer-top {
         padding: 40px 60px 20px;
     }
@@ -404,7 +394,6 @@ footer {
         width: 30%;
     }
 }
-
 @media (max-width: 600px) {
     h1, h2 {
         font-size: 1.5rem;
@@ -418,7 +407,6 @@ footer {
     .main-btn, .btn {
         font-size: 1rem;
     }
-
     .field label {
         font-size: 0.825rem;
     }
@@ -453,7 +441,6 @@ footer {
         width: 30px;
         height: 30px;
     }
-
     header {
         padding: 0 20px;
     }
@@ -464,7 +451,6 @@ footer {
     header nav > a:not(.logotype) {
         display: none;
     }
-
     .footer-top {
         padding: 40px 20px 30px;
         flex-direction: column;
