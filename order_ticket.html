@@ -30,37 +30,34 @@
             <div class="order-content">
                 <article class="summary">
                     <img src="img/images/attraction_3.png" alt="Надувной батут">
-                    <h3>Надувной батут</h3>
-                    <p class="card-price"></p>
-                    <p class="description"></p>
+                    <h3>Аттракционы</h3>
+                    <p>Работаем ежедневно с 10:00 до 20:00.</p>
                 </article>
-                <form>
+                <form action="order_detail.html">
                     <div class="field">
                         <label for="service">Аттракцион</label>
-                        <select id="service">
-                            <option value="0">Надувной батут</option>
-                            <option value="1">Карусель</option>
-                            <option value="2">Картинг</option>
-                            <option value="3">Батут</option>
+                        <select id="service" name="service">
+                            <option>Надувной батут — 399 ₽ / 20 минут</option>
+                            <option>Карусель — 344 ₽ / 10 минут</option>
+                            <option>Картинг — 999 ₽ / 15 минут</option>
+                            <option>Батут — 500 ₽ / 15 минут</option>
                         </select>
                     </div>
                     <div class="order-fields">
                         <div class="field">
                             <label for="date">Дата посещения</label>
-                            <input type="date" id="date" required>
+                            <input type="date" id="date" name="date" required>
                         </div>
                         <div class="field">
                             <label for="time">Начало</label>
-                            <input type="time" id="time" min="10:00" required>
+                            <input type="time" id="time" name="time" max="19:50" min="10:00" required>
                         </div>
                     </div>
                     <div class="field">
                         <label for="count">Количество билетов</label>
-                        <input type="number" id="count" min="1" value="1" required>
+                        <input type="number" id="count" name="count" min="1" value="1" required>
                     </div>
-                    <p>Работаем ежедневно с 10:00 до 20:00. Цена указана за один билет.</p>
-                    <h3 aria-live="polite"></h3>
-                    <button class="main-btn">Оформить заказ</button>
+                    <button class="main-btn">Посмотреть детали</button>
                 </form>
             </div>
         </section>

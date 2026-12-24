@@ -30,37 +30,34 @@
             <div class="order-content">
                 <article class="summary">
                     <img src="img/images/party_12.png" alt="Вечеринка">
-                    <h3>Вечеринка</h3>
-                    <p class="card-price"></p>
-                    <p class="description"></p>
+                    <h3>Праздничные наборы</h3>
+                    <p>Работаем ежедневно с 10:00 до 20:00.</p>
                 </article>
-                <form>
+                <form action="order_detail.html">
                     <div class="field">
                         <label for="service">Праздничный набор</label>
-                        <select id="service">
-                            <option value="4">Вечеринка</option>
-                            <option value="5">Пика-пика</option>
-                            <option value="6">Лучший день</option>
-                            <option value="7">Шоу</option>
+                        <select id="service" name="service">
+                            <option>Вечеринка — 5000 ₽ / 2 часа</option>
+                            <option>Пика-пика — 9999 ₽ / 1 час</option>
+                            <option>Лучший день — 3000 ₽ / 1 час</option>
+                            <option>Шоу — 5555 ₽ / 1 час</option>
                         </select>
                     </div>
                     <div class="order-fields">
                         <div class="field">
                             <label for="date">Дата посещения</label>
-                            <input type="date" id="date" required>
+                            <input type="date" id="date" name="date" required>
                         </div>
                         <div class="field">
                             <label for="time">Начало</label>
-                            <input type="time" id="time" min="10:00" required>
+                            <input type="time" id="time" name="time" max="19:00" min="10:00" required>
                         </div>
                     </div>
                     <div class="field">
                         <label for="count">Количество гостей</label>
-                        <input type="number" id="count" min="1" value="1" required>
+                        <input type="number" id="count" name="count" min="1" value="1" required>
                     </div>
-                    <p>Работаем ежедневно с 10:00 до 20:00. Цена указана за весь набор.</p>
-                    <h3 aria-live="polite"></h3>
-                    <button class="main-btn">Оформить заказ</button>
+                    <button class="main-btn">Посмотреть детали</button>
                 </form>
             </div>
         </section>

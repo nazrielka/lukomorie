@@ -39,10 +39,6 @@ main article, main form {
 .order-fields .field, .order-fields input {
     min-width: 0;
 }
-.notice {
-    font-size: 0.875rem;
-    color: var(--dark-gray);
-}
 .user {
     text-align: center;
 }
@@ -53,35 +49,8 @@ main article, main form {
     border-radius: 50%;
     margin: 0 auto;
 }
-.order-row {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-    padding: 1rem 0;
-    border-top: 1px solid var(--light-gray);
-}
-.order-row img {
-    width: 30%;
-    aspect-ratio: 1.25;
-    object-fit: cover;
-    border-radius: 16px;
-}
-.order-row h4 {
-    font-size: 1.25rem;
-    font-weight: 700;
-}
-.order-row p {
-    margin: 0.5rem 0;
-}
-.order-row strong {
-    color: var(--green);
-}
 .details {
     max-width: 640px;
-}
-.details .order-row {
-    padding: 0;
-    border: none;
 }
 
 @media (max-width: 1024px) {
@@ -113,11 +82,5 @@ main article, main form {
     }
     .order-fields {
         grid-template-columns: 1fr;
-    }
-    .order-row {
-        gap: 0.75rem;
-    }
-    .order-row h4 {
-        font-size: 1rem;
     }
 }
