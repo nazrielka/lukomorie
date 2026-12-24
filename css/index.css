@@ -1,8 +1,5 @@
-nav .main-btn, nav menu li:last-child {
-    display: none;
-}
 .hero {
-    padding: 240px 100px 120px;
+    padding: 156px 5% 72px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -21,11 +18,12 @@ nav .main-btn, nav menu li:last-child {
     line-height: 120%;
 }
 .hero-content p {
-    width: 55%;
-    margin-bottom: 3rem;
-    font-size: 1.5rem
+    width: 85%;
+    margin-bottom: 2rem;
+    font-size: 1.25rem
 }
 .hero-actions {
+    flex-wrap: wrap;
     width: 100%;
     display: flex;
     align-items: center;
@@ -39,19 +37,18 @@ nav .main-btn, nav menu li:last-child {
     border-radius: var(--radius);
 }
 .about-us h2 {
-    padding: 40px 100px;
+    padding: 36px 5%;
 }
 .about-us-cards {
-    padding: 100px;
+    padding: 48px 5%;
     display: flex;
     justify-content: space-between;
     gap: 2%;
-    background: var(--linear-green-mint);
-    margin-bottom: 8rem;
+    background: linear-gradient(to right, #85DE85, #44CF99);
 }
 .about-us-card {
     width: 23%;
-    padding: 20px 20px 40px;
+    padding: 28px 16px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -64,12 +61,16 @@ nav .main-btn, nav menu li:last-child {
 .about-us-card img {
     height: 110px;
 }
+.about-us-card h3 {
+    font-size: 1.375rem;
+    margin-bottom: 0.5rem;
+}
 .about-us-card p {
     color: var(--dark-gray);
 }
 
 .reviews {
-    padding: 40px 100px 160px;
+    padding: 64px 5%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -83,6 +84,8 @@ nav .main-btn, nav menu li:last-child {
     font-size: 1.5rem;
 }
 .slider-reviews {
+    width: 100%;
+    max-width: 1200px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -97,8 +100,8 @@ nav .main-btn, nav menu li:last-child {
     height: 75px;
 }
 .review-card {
-    width: 75%;
-    padding: 50px;
+    width: 80%;
+    padding: 32px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -106,13 +109,13 @@ nav .main-btn, nav menu li:last-child {
     border-radius: var(--radius)
 }
 .review-image, .avatar{
-    width: 45%;
+    width: 37%;
     aspect-ratio: 1;
     object-fit: cover;
     border-radius: 50%;
 }
 .review-content {
-    width: 40%;
+    width: 56%;
     display: flex;
     flex-direction: column;
     gap: 30px;
@@ -153,7 +156,7 @@ nav .main-btn, nav menu li:last-child {
     display: none;
 }
 .gallery {
-    padding: 80px 0 120px;
+    padding: 56px 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -161,6 +164,8 @@ nav .main-btn, nav menu li:last-child {
     background-color: var(--white);
 }
 .gallery > p {
+    text-align: center;
+    margin: 8px 20px 20px;
     color: var(--gray);
     font-size: 1.5rem;
 }
@@ -203,7 +208,7 @@ nav .main-btn, nav menu li:last-child {
 
 @media (max-width: 1024px) {
     .hero {
-        padding: 160px 60px 60px;
+        padding: 124px 5% 48px;
     }
      .hero-content {
         width: 60%;
@@ -220,13 +225,13 @@ nav .main-btn, nav menu li:last-child {
     }
     .hero-image {
         width: 30%;
-        aspect-ratio: 0.5;
+        aspect-ratio: 0.85;
     }
     .about-us h2 {
-        padding: 20px 60px;
+        padding: 24px 5%;
     }
     .about-us-cards {
-        padding: 60px 60px;
+        padding: 36px 5%;
         flex-wrap: wrap;
         gap: 1rem 4%;
     }
@@ -240,18 +245,8 @@ nav .main-btn, nav menu li:last-child {
     .about-us-card h3 {
         font-size: 1.5rem;
     }
-    .catalog {
-        padding: 40px 60px;
-    }
-    .cards {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.5rem;
-    }
-    .card-info ul {
-        gap: 0.5rem;
-    }
     .reviews {
-        padding: 60px;
+        padding: 40px 5%;
     }
     .reviews-header p {
         font-size: 1rem;
@@ -260,8 +255,11 @@ nav .main-btn, nav menu li:last-child {
         width: 50px;
         height: 50px;
     }
+    .slider-reviews {
+        gap: 0.5rem;
+    }
     .review-card {
-        padding: 10px 20px;
+        padding: 20px;
     }
     .review-image {
         width: 30%;
@@ -278,7 +276,7 @@ nav .main-btn, nav menu li:last-child {
         height: 16px;
     }
     .review-text .review-author {
-        font-size: 0.75rem;
+        font-size: 0.875rem;
     }
     .gallery {
         padding-bottom: 80px;
@@ -304,13 +302,14 @@ nav .main-btn, nav menu li:last-child {
 }
 
 @media (max-width: 600px) {
-    header nav menu li:nth-last-child(2) {
-        display: inline;
-    }
     .hero {
-        padding: 160px 20px 60px;
+        padding: 92px 20px 36px;
         flex-direction: column-reverse;
         gap: 1rem;
+    }
+    .hero-actions a {
+        flex: 1 1 140px;
+        padding: 10px 8px;
     }
     .hero-image {
         width: 100%;
@@ -325,7 +324,7 @@ nav .main-btn, nav menu li:last-child {
     .hero-content p {
         width: 90%;
         margin-bottom: 1rem;
-        font-size: 0.75rem;
+        font-size: 0.875rem;
     }
     .about-us h2 {
         padding: 20px;
@@ -352,28 +351,10 @@ nav .main-btn, nav menu li:last-child {
         font-size: 1rem;
     }
     .about-us-card p {
-        font-size: 0.75rem;
-    }
-    .catalog {
-        padding: 40px 60px;
-    }
-    .catalog-group { 
-        margin-top: 1rem;
-    }
-    .cards {
-        grid-template-columns: repeat(1, 1fr);
-        gap: 0.5rem;
-    }
-    .card .tags {
-        bottom: 5px;
-        left: 5px;
-    }
-    .card-info ul {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.5rem;
+        font-size: 0.875rem;
     }
     .reviews {
-        padding: 60px 20px;
+        padding: 40px 20px;
     }
     .reviews-header p {
         font-size: 0.875rem;
@@ -395,8 +376,11 @@ nav .main-btn, nav menu li:last-child {
         display: flex
     }
 
+    .gallery {
+        padding: 36px 0;
+    }
     .gallery p {
-        font-size: 0.75rem;
+        font-size: 0.875rem;
     }
     .slider-gallery {
         aspect-ratio: 1.5;

@@ -19,21 +19,34 @@
                     <li><a href="index.html">Главная</a></li>
                     <li><a href="catalog_attractions.html">Аттракционы</a></li>
                     <li><a href="catalog_celebrations.html">Праздники</a></li>
-                    <li><a href="profile.html">Профиль</a></li>
-                    <li><a href="login.html">Вход</a></li>
                 </menu>
             </div>
             <a href="profile.html"><img src="img/icons/profil-icon.svg" alt="Профиль"></a>
-            <a href="login.html" class="main-btn">Вход</a>
         </nav>
     </header>
     <main>
-
+        <section class="profile">
+            <h1>Личный кабинет</h1>
+            <div class="order-content">
+                <article class="user">
+                    <img src="img/images/profile-avatar.jpg" alt="Аватар">
+                    <h3>Гость</h3>
+                    <a href="catalog_attractions.html" class="main-btn">Выбрать аттракцион</a>
+                    <a href="catalog_celebrations.html" class="btn">Заказать праздник</a>
+                </article>
+                <article class="history">
+                    <h2>Мои заказы</h2>
+                    <div class="orders">
+                        <p>У вас пока нет заказов.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
     </main>
     <footer>
         <div class="footer-top">
             <div class="footer-content">
-                <a href="#" class="logotype">
+                <a href="index.html" class="logotype">
                     <img src="img/logotype.svg" alt="Лукоморье">
                 </a>
                 <div class="footer-columns">
@@ -49,7 +62,7 @@
                         <h4>Навигация</h4>
                         <nav>
                             <menu>
-                                <li><a href="#">Главная</a></li>
+                                <li><a href="index.html">Главная</a></li>
                                 <li><a href="catalog_attractions.html">Аттракционы</a></li>
                                 <li><a href="catalog_celebrations.html">Праздники</a></li>
                                 <li><a href="profile.html">Профиль</a></li>
@@ -79,5 +92,6 @@
             <p class="copyright">© Лукоморье, 2026. Все права защищены</p>
         </div>
     </footer>
+    <script src="js/orders.js"></script>
 </body>
 </html>

@@ -1,0 +1,123 @@
+main {
+    padding: 144px 5% 64px;
+    min-height: 85vh;
+}
+main section {
+    max-width: 1160px;
+    margin: 0 auto;
+}
+main h1 {
+    margin-bottom: 2rem;
+}
+.order-content {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: start;
+    gap: 2rem;
+}
+main article, main form {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    background-color: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    min-width: 0;
+}
+.summary img {
+    width: 100%;
+    aspect-ratio: 1.5;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.order-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.order-fields .field, .order-fields input {
+    min-width: 0;
+}
+.notice {
+    font-size: 0.875rem;
+    color: var(--dark-gray);
+}
+.user {
+    text-align: center;
+}
+.user img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+.order-row {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--light-gray);
+}
+.order-row img {
+    width: 30%;
+    aspect-ratio: 1.25;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.order-row h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.order-row p {
+    margin: 0.5rem 0;
+}
+.order-row strong {
+    color: var(--green);
+}
+.details {
+    max-width: 640px;
+}
+.details .order-row {
+    padding: 0;
+    border: none;
+}
+
+@media (max-width: 1024px) {
+    main {
+        padding: 120px 5% 48px;
+    }
+    .order-content {
+        gap: 1rem;
+    }
+    main article, main form {
+        padding: 20px;
+        gap: 1rem;
+    }
+}
+@media (max-width: 800px) {
+    .order-content {
+        grid-template-columns: 1fr;
+    }
+    .summary img {
+        max-height: 220px;
+    }
+}
+@media (max-width: 600px) {
+    main {
+        padding: 96px 20px 40px;
+    }
+    main h1 {
+        margin-bottom: 1rem;
+    }
+    .order-fields {
+        grid-template-columns: 1fr;
+    }
+    .order-row {
+        gap: 0.75rem;
+    }
+    .order-row h4 {
+        font-size: 1rem;
+    }
+}

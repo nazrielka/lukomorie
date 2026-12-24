@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Праздники</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/catalogs.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logotype">
+                <img src="img/logotype.svg" alt="Лукоморье">
+            </a>
+            <div class="menu-wrapper">
+                <img src="img/icons/menu-icon.svg" alt="Меню" class="burger-menu">
+                <menu>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog_attractions.html">Аттракционы</a></li>
+                    <li><a href="catalog_celebrations.html">Праздники</a></li>
+                </menu>
+            </div>
+            <a href="login.html" class="main-btn">Вход</a>
+        </nav>
+    </header>
+    <main>
+        <section class="catalog">
+            <h1>Праздничные наборы</h1>
+            <aside class="filter-panel">
+                <input type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
+                <select aria-label="Продолжительность">
+                    <option value="">Любая продолжительность</option>
+                    <option value="1 час">1 час</option>
+                    <option value="2 часа">2 часа</option>
+                </select>
+                <select aria-label="Сортировка">
+                    <option value="0">По умолчанию</option>
+                    <option value="1">Сначала дешевле</option>
+                    <option value="-1">Сначала дороже</option>
+                </select>
+            </aside>
+            <div class="cards">
+                <article class="card">
+                    <div class="card-image">
+                        <img src="img/images/party_12.png" alt="Праздник">
+                        <span class="rating">5,0</span>
+                        <div class="tags">
+                            <span>Комната</span>
+                            <span>Игра</span>
+                            <span>Популярное</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h4>Вечеринка</h4>
+                        <p class="card-price">5000 ₽ / 2 часа</p>
+                        <ul>
+                            <li>до 12 человек</li>
+                            <li>супер подарок</li>
+                            <li>2 аниматора</li>
+                        </ul>
+                        <a href="order_celebration.html?id=4" class="main-btn">Заказать</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image">
+                        <img src="img/images/animator_3.png" alt="Пика-праздник">
+                        <span class="rating">5,1</span>
+                        <div class="tags">
+                            <span>Выездной</span>
+                            <span>Пикачу!</span>
+                            <span>Популярное</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h4>Пика-пика</h4>
+                        <p class="card-price">9999 ₽ / 1 час</p>
+                        <ul>
+                            <li>праздник для 1</li>
+                            <li>Назару бесплатно</li>
+                            <li>с собой покеболы</li>
+                            <li>пикачу</li>
+                        </ul>
+                        <a href="order_celebration.html?id=5" class="main-btn">Заказать</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image">
+                        <img src="img/images/party_11.png" alt="Праздник">
+                        <span class="rating">5,0</span>
+                        <div class="tags">
+                            <span>Комната</span>
+                            <span>Популярное</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h4>Лучший день</h4>
+                        <p class="card-price">3000 ₽ / 1 час</p>
+                        <ul>
+                            <li>до 6 человек</li>
+                            <li>от 3 до 14 лет</li>
+                            <li>все аттракционы</li>
+                        </ul>
+                        <a href="order_celebration.html?id=6" class="main-btn">Заказать</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image">
+                        <img src="img/images/party_7.png" alt="Праздник">
+                        <span class="rating">5,0</span>
+                        <div class="tags">
+                            <span>Комната</span>
+                            <span>Шоу</span>
+                            <span>Популярное</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h4>Шоу</h4>
+                        <p class="card-price">5555 ₽ / 1 час</p>
+                        <ul>
+                            <li>3 аниматора</li>
+                            <li>до 12 человек</li>
+                            <li>одобрено пикачу</li>
+                            <li>хорошие дети</li>
+                        </ul>
+                        <a href="order_celebration.html?id=7" class="main-btn">Заказать</a>
+                    </div>
+                </article>
+            </div>
+            <p hidden>Таких наборов нет. Измените запрос или продолжительность.</p>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-top">
+            <div class="footer-content">
+                <a href="index.html" class="logotype">
+                    <img src="img/logotype.svg" alt="Лукоморье">
+                </a>
+                <div class="footer-columns">
+                    <div class="footer-column">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li>Адрес: г. Томск, ул. Пушкина, д. 1</li>
+                            <li>Телефон: 8 952 888-88-88</li>
+                            <li>Режим работы: с 10:00 до 20:00, ежедневно</li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Навигация</h4>
+                        <nav>
+                            <menu>
+                                <li><a href="index.html">Главная</a></li>
+                                <li><a href="catalog_attractions.html">Аттракционы</a></li>
+                                <li><a href="catalog_celebrations.html">Праздники</a></li>
+                                <li><a href="profile.html">Профиль</a></li>
+                            </menu>
+                        </nav>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Документы</h4>
+                        <ul>
+                            <li><a href="#">Оферта</a></li>
+                            <li><a href="#">Политика конфиденциальности</a></li>
+                            <li><a href="#">Правила посещения</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-groups">
+                    <a href="#"><img src="img/icons/max-icon.svg" alt="МАХ"> Наш канал в MAХ</a>
+                    <a href="#"><img src="img/icons/vk-icon.svg" alt="ВКонтакте"> Наше сообщество во ВКонтакте</a>
+                </div>
+            </div>
+            <div class="footer-map">
+                <img src="img/images/location.png" alt="Яндекс карта" class="map">
+                <h4>Мы на карте</h4>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">© Лукоморье, 2026. Все права защищены</p>
+        </div>
+    </footer>
+    <script src="js/catalog.js"></script>
+</body>
+</html>

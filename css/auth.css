@@ -1,9 +1,6 @@
-nav > a:nth-last-child(2), nav menu li:nth-last-child(2) {
-    display: none;
-}
 .auth {
     min-height: 100vh;
-    padding: 160px 0 60px;
+    padding: 140px 20px 60px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -20,6 +17,7 @@ nav > a:nth-last-child(2), nav menu li:nth-last-child(2) {
     box-shadow: var(--shadow);
 }
 .auth h1 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
     text-align: center;
 }
 .auth form p {
@@ -37,7 +35,7 @@ nav > a:nth-last-child(2), nav menu li:nth-last-child(2) {
 }
 @media (max-width: 600px) {
     .auth {
-        padding: 120px 20px 40px;
+        padding: 92px 20px 40px;
     }
     .auth form {
         padding: 25px 20px;
